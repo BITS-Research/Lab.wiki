@@ -24,7 +24,7 @@ For communication:
 
 - By default use Github issues in your repository to ask questions or solicit feedback. Be sure to tag me if you want a rapid response. 
 - If you need more immediate help or want to have a real-time discussion (or just goof off) use [Riot.im](https://riot.im/) [A privacy preserving slack alternative] - our team has a secure private room you can access [here](https://matrix.to/#/!SSJrQHKpuEbChJXkHi:matrix.org?via=matrix.org)  
-- If you want to schedule a meeting with me use [Calendly](calendly.com/nmweber). DO NOT HESITATE to schedule a meeting. You, this lab, and our research is my #1 priority. 
+- If you want to schedule a meeting with me use [Calendly](https://www.calendly.com/nmweber). DO NOT HESITATE to schedule a meeting. You, this lab, and our research is my #1 priority. 
 
 For organizing research:
 
