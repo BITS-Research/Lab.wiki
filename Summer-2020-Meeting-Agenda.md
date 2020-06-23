@@ -18,9 +18,9 @@
 
 - [Small introduction to our lab and ways you can help (besides doing important research)](https://github.com/BITS-Research/Lab/wiki) 
 
-
 - Communication
 - - Sign up for Riot.im (see wiki)
+- - Sign up for a meeting with me using [Calendly](calendly.com/nmweber)
 - - Put my phone number in your phone - 312.330.1187 (Same number on Signal) 
 - - Use GH issues
 
