@@ -2,7 +2,7 @@ This is a page to put ideas you might have about future research. This can be re
 
 **Persistence of Controversial Data on the Web**
 
-Datasets used in the machine vision are often flagged by the research community as potentially harmful, and then pulled down by the dataset creator / institution supporting the controversial work. Here are some examples from Adam Harvey:
+Datasets used in the machine vision are often flagged by the research community as potentially harmful, and then pulled down by the dataset creator / institution supporting the controversial work. Here are some examples from [Adam Harvey](https://twitter.com/adamhrv/status/1278604672408997889):
 
 - HRT Transgender dataset (2017)
 - MS-Celeb (2019) *partial
