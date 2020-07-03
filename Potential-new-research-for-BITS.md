@@ -14,6 +14,6 @@ Datasets used in the machine vision are often flagged by the research community 
 - Oxford Town Centre (2020)
 - TinyImages (2020)
 
-You can still find many of these available - either through following links on github where other researchers have downloaded them and are still promoting their use, or even in the Internet Archive's WayBack Machine (e.g. the TinyImages Dataset [here](https://web.archive.org/web/20191220012349/http://horatio.cs.nyu.edu/mit/tiny/data/index.html) 
+You can still find many of these available - either through following links on github where other researchers have downloaded them and are still promoting their use, or even in the Internet Archive's WayBack Machine (e.g. the TinyImages Dataset [here](https://web.archive.org/web/20191220012349/http://horatio.cs.nyu.edu/mit/tiny/data/index.html)) 
 
 This idea is related to another project that I have some literature around: How do privacy breaches / illicit data scraping / unethical access to data get mentioned in scientific literature: A number of very public data breaches - such as Facebook leaks, Ashley Madison data dumps, PII exposure in FOIA, Craigslist scraping have received media attention for breaking social norms (and in some cases laws) around data access. However, these data sources are still very popular in some social science fields. This project would do an exploratory study to see how this data is referenced and described in social science publications. If you're interested in this project I have a number of publications that draw upon this data as a starting point.
