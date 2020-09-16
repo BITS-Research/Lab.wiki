@@ -12,9 +12,9 @@ Below are a list of research projects that our groups is interesting in working 
 
 **Projects that need immediate research help**
 
-- **Issues using open data**: We would like to update to data collected for a [previous study](https://asistdl.onlinelibrary.wiley.com/doi/full/10.1002/pra2.2017.14505401172) of how open data issues are communicated to public data owners. 
+- **Issues using open data**: We would like to update to data collected for a [previous study](https://asistdl.onlinelibrary.wiley.com/doi/full/10.1002/pra2.2017.14505401172) of how open data issues are communicated to public data owners. This project will require you to apply categories to existing issues that we have scraped from the web. No experience is needed to work on this project. 
 
-- **The transfer of open data into research literature**: In a [previous study](https://arxiv.org/abs/1802.03074) we collected all mentions, citations, and references to open data that were used in scientific publications. We have no updated this data and we are looking for help coding and analyzing the data for publication. If you are new to research this is an excellent project to start with.  
+- **The transfer of open data into research literature**: In a [previous study](https://arxiv.org/abs/1802.03074) we collected all mentions, citations, and references to open data that were used in scientific publications. We have no updated this data and we are looking for help coding and analyzing the data for publication. **If you are new to research this is an excellent project to start with.**  
 
 - **Building a dynamic survey tool for data privacy judgements** - Our research team has been interviewing people who manage sensitive data, and we would like to begin developing a new platform using open-source tools for conducting a broad survey. This project will require you to understand the programming language R, and general web development. This will be a fun, and ongoing project with potential for very high impact. Read more about the project [here](https://github.com/BITS-Research/FactorialSurveyDesign/wiki/Using-FormR-to-create-a-FVS)
 
