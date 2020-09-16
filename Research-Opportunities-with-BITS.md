@@ -1,5 +1,3 @@
-## Research Opportunities with BITS
-
 Below are a list of research projects that our groups is interesting in working on. **If you are interested in working one of these projects follow these steps:** 
 
 1. If you don't already have one, create a [Github account](https://github.com/join)
