@@ -4,9 +4,9 @@ Welcome to documentation for the BITS lab.
 
 BITS stands for Building Institutions and Technologies Sustainably. 
 
-The goal of our lab is to develop, study, and evaluate the use of technologies that serve the public interest. This includes scientific research as well as civic engagement. 
+The goal of our research group is to develop, study, and evaluate the use of technologies that serve the public interest. This includes scientific research as well as civic engagement. 
 
-Our research lab runs under a cooperative model. This means that everyone is a members has equal say, and equal responsibilities in maintaining our virtual lab. I don't ask much in the way of commitment, other than you agreeing to follow some of the guidelines below. 
+Our research lab runs under a cooperative model. This means that everyone has equal say, and equal responsibilities in maintaining our virtual lab. I don't ask much in the way of commitment, other than you agreeing to follow some of the guidelines below. 
 
 ## Our commitment to Open Science 
 Let's be a lab that is committed to doing open science that is in the public interest. Sometimes our research will have direct impacts on people and technologies, and other times our impact will be experienced more indirectly by making our work transparent, reproducible, and ethical. 
