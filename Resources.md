@@ -1,0 +1,1 @@
+Protocol for reporting results of Qualitative Research http://cdn.elsevier.com/promis_misc/ISSM_COREQ_Checklist.pdf 
