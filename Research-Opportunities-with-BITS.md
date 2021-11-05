@@ -1,12 +1,12 @@
 Below are a list of research projects that our group is working on (or wants to work on but we need help!)
 
-**If you are interested in working one of these projects follow these steps:** 
+**If you are interested in working on one of these projects or gaining some research experience follow these steps:** 
 
-1. If you don't already have one, create a [Github account](https://github.com/join)
+1. Create a [Github account](https://github.com/join)
 2. Create an [issue](https://github.com/BITS-Research/Lab/issues/new) in this repository.
-3. Title the issue with a description of the project (see below). Then describe the following:
+3. Title the issue with a description of the project you want to work on (see below for specific projects we need help with). Then describe the following:
 - Why you are interested in this research project (e.g. Do you have experience with this topic? Does it sound cool and you just want to find out more? etc.) 
-- Spend 5 minutes googling some of the keywords. What did you find? What ideas or questions does this spark for you in working on this research project?
+- Spend 5 minutes googling some of the keywords of the project. What did you find? What ideas or questions does this spark for you in working on this research project?
 - What is your availability for working on this research? (e.g. I can devote 5-10 hours per week for the next two quarters)
 - Suggest a time to meet with me in the next seven days to discuss, and leave an email where I contact you. 
 5. I'll follow up with you to schedule a time to meet. 
@@ -20,16 +20,15 @@ Below are a list of research projects that our group is working on (or wants to 
 
 - **Web accessibility of Elected Officials Websites** - Candidates running for mayor or city council often develop websites that make clear their positions on important issues to voters. But, often these websites don't include design that makes them accessible to all voters. We have been building automated tools to assess candidate websites see https://github.com/BITS-Research/access-2020-localelections - but we need help collecting more web addresses for the 2022 election cycle. If you want to sign up for a project to do over the summer of 2022 (or in Spring 2022) please submit an issue and we will get in touch!
 
-Below are projects that are not started or in the early stages of development. If you are interested in one of these projects it will take some additional time to get started, but all of these have potential for being a capstone, independent study, or gaining research experience.
-
-- **Building computational models for city council debate analysis** - City and county council data is rarely studied or used in large-scale comparitive studies because each city and county may use entirely unique archiving systems compared to one another. We built [Council Data Project](https://github.com/CouncilDataProject) to 1: improve the accessibility of council information, and 2: to generate standardized council meeting datasets as easily as possible. What can we do with this data? We can measure:
+- **Building computational models for city council debate analysis** - City and county council data is rarely studied or used in large-scale comparative studies because each city and county may use entirely unique archiving systems compared to one another. We built [Council Data Project](https://github.com/CouncilDataProject) to 1: improve the accessibility of council information, and 2: to generate standardized council meeting datasets as easily as possible. What can we do with this data? We can measure:
     - topical shift over time (i.e. what topics are "trending" in council)
     - topical latency (i.e. how long does it take for a topic to be discussed after it is discussed by activists)
     - how to build purely computational methods for segmenting the multi-hour-long meetings into their discreet parts (i.e. public comment, discussion on bill a, discussion on bill b, etc.)
     - fine tuning models for audio classification (i.e. label each sentence in the transcript with the speaker)
     - measure the sentiment of the meeting (i.e. what was the language that public commenters used to discuss a policy vs what was the council members used to discuss a policy)
+- And much more! **For the web-devs and data visualization minds**, all of these ideas also should have some web application component to them, for after we build the model, we will want to deploy it to all deployed instances of Council Data Project. Many of these are more fleshed out on our roadmap: https://github.com/CouncilDataProject/cdp-roadmap/issues -- some Python experience encouraged.
 
-    And much more! For the web-devs and data visualization minds, all of these ideas also should have some web application component to them, for after we build the model, we will want to deploy it to all deployed instances of Council Data Project. Many of these are more fleshed out on our roadmap: https://github.com/CouncilDataProject/cdp-roadmap/issues -- some Python experience encouraged.
+Below are projects that are not started or in the early stages of development. If you are interested in one of these projects it will take some additional time to get started, but all of these have potential for being a capstone, independent study, or gaining research experience.
 
 - **Fines and Fees in Public Libraries** We've previously collected a bunch of data on public libraries that have eliminated or reduced fines for late materials -- > https://github.com/OpenDataLiteracy/FinesAndFees ... We want to update this dataset. This will require conducting basic web searches and entering data on a spreadsheet - no experience is required. 
 
