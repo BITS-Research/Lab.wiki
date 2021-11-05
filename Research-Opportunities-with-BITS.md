@@ -16,8 +16,6 @@ Below are a list of research projects that our group is working on (or wants to 
 
 - **Issues using open data**: We would like to update to data collected for a [previous study](https://asistdl.onlinelibrary.wiley.com/doi/full/10.1002/pra2.2017.14505401172) of how open data issues are communicated to public data owners. This project will require you to apply categories to existing issues that we have scraped from the web. No experience is needed to work on this project, but an interest in qualitative coding would be helpful. 
 
-- **The transfer of open data into research literature**: In a [previous study](https://arxiv.org/abs/1802.03074) we collected all mentions, citations, and references to open data that were used in scientific publications. We have now updated this data and we are looking for help coding and analyzing the data for publication. **If you are new to research this is an excellent project to start with.**  
-
 - **Building an interactive tool for data privacy judgements** - We are interested in developing a software package to conduct interactive surveys. We have a potential project in mind This project will require you to be able to work in Python, and understand general web development. This will be a fun, and ongoing project with potential for very high impact. 
 
 - **Web accessibility of Elected Officials Websites** - Candidates running for mayor or city council often develop websites that make clear their positions on important issues to voters. But, often these websites don't include design that makes them accessible to all voters. We have been building automated tools to assess candidate websites - but we need help collecting more web addresses for the 2022 election cycle If you want to sign up for a project to do over the summer of 2022 (or in Spring 2022) please submit an issue and we will get in touch!
@@ -26,10 +24,11 @@ Below are projects that are not started or in the early stages of development. I
 
 **JACKSON ADD PROJECTS HERE**
 
+- **Fines and Fees in Public Libraries** We've previously collected a bunch of data on public libraries that have eliminated or reduced fines for late materials -- > https://github.com/OpenDataLiteracy/FinesAndFees ... We want to update this dataset. This will require conducting basic web searches and entering data on a spreadsheet - no experience is required. 
 
-**Persistence of Controversial Data on the Web**
+- **The transfer of open data into research literature**: In a [previous study](https://arxiv.org/abs/1802.03074) we collected all mentions, citations, and references to open data that were used in scientific publications. We have now updated this data and we are looking for help coding and analyzing the data for publication. **If you are new to research this is an excellent project to start with.**  
 
-Datasets used in the machine vision are often flagged by the research community as potentially harmful, and then pulled down by the dataset creator / institution supporting the controversial work. Here are some examples from [Adam Harvey](https://twitter.com/adamhrv/status/1278604672408997889):
+- **Persistence of Controversial Data on the Web** : Datasets used in the machine vision are often flagged by the research community as potentially harmful, and then pulled down by the dataset creator / institution supporting the controversial work. Here are some examples from [Adam Harvey](https://twitter.com/adamhrv/status/1278604672408997889):
 
 - HRT Transgender dataset (2017)
 - MS-Celeb (2019) *partial
