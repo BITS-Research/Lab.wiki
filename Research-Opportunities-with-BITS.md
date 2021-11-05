@@ -26,7 +26,7 @@ Below are a list of research projects that our group is working on (or wants to 
     - how to build purely computational methods for segmenting the multi-hour-long meetings into their discreet parts (i.e. public comment, discussion on bill a, discussion on bill b, etc.)
     - fine tuning models for audio classification (i.e. label each sentence in the transcript with the speaker)
     - measure the sentiment of the meeting (i.e. what was the language that public commenters used to discuss a policy vs what was the council members used to discuss a policy)
-- And much more! **For the web-devs and data visualization minds**, all of these ideas also should have some web application component to them, for after we build the model, we will want to deploy it to all deployed instances of Council Data Project. Many of these are more fleshed out on our roadmap: https://github.com/CouncilDataProject/cdp-roadmap/issues -- some Python experience encouraged.
+    - And much more! **For the web-devs and data visualization minds**, all of these ideas also should have some web application component to them, for after we build the model, we will want to deploy it to all deployed instances of Council Data Project. Many of these are more fleshed out on our roadmap: https://github.com/CouncilDataProject/cdp-roadmap/issues -- some Python experience encouraged.
 
 Below are projects that are not started or in the early stages of development. If you are interested in one of these projects it will take some additional time to get started, but all of these have potential for being a capstone, independent study, or gaining research experience.
 
