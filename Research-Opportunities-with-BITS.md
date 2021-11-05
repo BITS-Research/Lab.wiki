@@ -28,7 +28,7 @@ Below are projects that are not started or in the early stages of development. I
 
 - **The transfer of open data into research literature**: In a [previous study](https://arxiv.org/abs/1802.03074) we collected all mentions, citations, and references to open data that were used in scientific publications. We have now updated this data and we are looking for help coding and analyzing the data for publication. **If you are new to research this is an excellent project to start with.**  
 
-- **Persistence of Controversial Data on the Web** : Datasets used in the machine vision are often flagged by the research community as potentially harmful, and then pulled down by the dataset creator / institution supporting the controversial work. Here are some examples from [Adam Harvey](https://twitter.com/adamhrv/status/1278604672408997889):
+**Persistence of Controversial Data on the Web** : Datasets used in the machine vision are often flagged by the research community as potentially harmful, and then pulled down by the dataset creator / institution supporting the controversial work. Here are some examples from [Adam Harvey](https://twitter.com/adamhrv/status/1278604672408997889):
 
 - HRT Transgender dataset (2017)
 - MS-Celeb (2019) *partial
