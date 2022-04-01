@@ -4,7 +4,7 @@ Project board: https://github.com/orgs/BITS-Research/projects/2/views/3
 - JB + RH - schedule your committee meetings soon
 - Puget Sound Clinic - Seed Grant and Summer Internship CFPs are coming soon
 - JASIST Special Issue CFP https://www.asist.org/2022/02/11/jasist-call-for-papers-special-issue-on-conceptual-models-of-the-sociotechnical/ - share with anyone you think might be interested 🙏
-- The iSchool made an offer to Martin Saveski 🤞 - he is visiting this weekend to make a decision
+- The iSchool made an offer to faculty candidate 🤞 
 
 **Project Updates**
 - CDP (Jackson): DSSG (👎 update); Councils in Action (CiA) Dataset (progress update); Exploratory analysis w/ CiA for ASIST (progress update and goal for next week); Description of undergrad research opportunities
