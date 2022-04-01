@@ -18,3 +18,10 @@ Project board: https://github.com/orgs/BITS-Research/projects/2/views/3
 - Summer plans - who is doing what and who wants / needs funding ? (need to know ASAP) 
  
 
+**Goals**
+- ASIST publications (2) 
+- Scheduled writing time / accountability - (Lindsey)
+- Public facing project (for yellow pages) (Richard)
+- JOHD dataset (Richard) 
+- SpeakerBoxx JOSS (Jackson) 
+- State of Open Data with Indigenous communities - research scoping (Turam) 
