@@ -15,6 +15,7 @@
 We will repeat that cycle until end of quarter. 
 
 **Meeting Agendas**
-
-Spring 2022
 - [[April 1]]
+- [[April 8]]
+- [[April 15]]
+- [[April 22]]
