@@ -1,4 +1,5 @@
 **Admin**
+- Remember to contribute to conference and journal spreadsheet for BITS https://docs.google.com/spreadsheets/d/1yZNlmG4lUanhZLzo280VFeIWe86bLYO0yOaoqUuGKuY/edit#gid=866397339 
 - Ethan Zuckerman talk on the 15th @ RAISE; Lucy Suchman on May 10 @ HCDE distinguished lecture series
 - Next Wed we are going to exchange papers with Andrea Thomer's lab at University of Michigan School of Information (UMSI)
 - - I can either provide my own working ASIST paper or we can provide one from Gigplat or CDP
